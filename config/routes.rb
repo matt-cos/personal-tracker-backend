@@ -7,6 +7,6 @@ Rails.application.routes.draw do
 
   # Everything the React app calls lives under /api
   scope "/api" do
-    # get "/workdays", to: "workdays#index"
+    resources :workdays
   end
 end
