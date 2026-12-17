@@ -8,5 +8,6 @@ Rails.application.routes.draw do
   # Everything the React app calls lives under /api
   scope "/api" do
     resources :workdays
+    get "dashboard", to: "dashboard#show"
   end
 end
