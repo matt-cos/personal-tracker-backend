@@ -10,7 +10,15 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_05_032051) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_16_150000) do
+  create_table "sleep_records", force: :cascade do |t|
+    t.date "date", null: false
+    t.integer "duration_seconds", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["date"], name: "index_sleep_records_on_date", unique: true
+  end
+
   create_table "workdays", force: :cascade do |t|
     t.date "date"
     t.integer "rating"
